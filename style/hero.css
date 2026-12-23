@@ -7,29 +7,43 @@
   /* Full screen hero section */
   width: 100%;
   min-height: 100dvh;
-  background: #0033a0;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 20% 28%, rgba(232, 255, 250, 0.28), transparent 38%),
+    radial-gradient(ellipse at 82% 18%, rgba(202, 247, 239, 0.22), transparent 36%),
+    linear-gradient(145deg, rgba(101, 216, 207, 0.5), rgba(8, 127, 163, 0.5));
   color: white;
   font-family: Futura;
   font-weight: bold;
   font-size: 30px;
   text-align: center;
+  text-shadow: 0 3px 14px rgba(5, 73, 91, 0.42);
 }
 .hero a {
   color: white;
   text-decoration: underline;
-  text-decoration-color: #c6093b;
+  text-decoration-color: #e6cc00;
 }
-
 /* A little "activation" to demonstrate JS is working in the template */
 .hero {
   transition: background 0.5s;
 }
 .hero.active {
-  background: #c6093b;
+  background:
+    radial-gradient(ellipse at 20% 28%, rgba(232, 255, 250, 0.28), transparent 38%),
+    radial-gradient(ellipse at 82% 18%, rgba(202, 247, 239, 0.22), transparent 36%),
+    linear-gradient(145deg, rgba(101, 216, 207, 0.5), rgba(8, 127, 163, 0.5));
 }
 .hero.active a {
   color: white;
-  text-decoration-color: #0033a0;
+  text-decoration-color: #36cc00;
 }
 
 @media (max-width: 800px) {
